@@ -1,6 +1,4 @@
-# TODO
-
-## Docker, CI/CD, DevOps, GitOps
+# Docker, CI/CD, DevOps, GitOps
 - [ ] Версионировать образы по версиям приложений
 - [ ] [Добавить HEALTHCHECK](https://testdriven.io/blog/docker-best-practices/#include-a-healthcheck-instruction)
 - [ ] Добавить линтинг для Dockerfile ([Hadolint](https://github.com/hadolint/hadolint))
@@ -11,7 +9,7 @@
 - [ ] Использовать [Kubernetes Secrets](https://kubernetes.io/docs/concepts/configuration/secret/)
 - [ ] Настроить GitHub Actions и Workflows для разворачивания приложения по push в ветки
 
-## Техническая документация
+# Техническая документация
 - [x] Где и как:
   - [GitHub Wiki](https://github.com/foss-news/fossnewsbot/wiki)
   - [GitHub Flavoured Markdown (GFM)](https://github.github.com/gfm/)
